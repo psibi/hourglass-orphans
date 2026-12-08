@@ -1,5 +1,5 @@
 name:                hourglass-orphans
-version:             0.1.0.0
+version:             0.2.0.0
 synopsis:            Orphan Aeson instances to hourglass
 description:         Orphan Aeson instances to hourglass
 homepage:            https://github.com/psibi/hourglass-orphans#readme
@@ -11,6 +11,7 @@ copyright:           2017 Sibi
 category:            Web
 build-type:          Simple
 extra-source-files:  README.md
+                     CHANGELOG.md
 cabal-version:       >=1.10
 
 library

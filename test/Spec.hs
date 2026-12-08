@@ -3,7 +3,7 @@
 import Data.Hourglass.Types.Orphans
 import Data.Aeson.Types
 import Test.Hspec
-import Data.Hourglass.Types
+import Time.Types
 import Data.Text
 
 main :: IO ()

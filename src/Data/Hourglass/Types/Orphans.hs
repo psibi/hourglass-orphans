@@ -5,10 +5,10 @@
 module Data.Hourglass.Types.Orphans
   ( 
    -- * Re-exports
-   module Data.Hourglass.Types
+   module Time.Types
   ) where
 
-import Data.Hourglass.Types
+import Time.Types
 import Data.Aeson
 import Data.Aeson.TH
 #if !MIN_VERSION_base(4,8,0)
